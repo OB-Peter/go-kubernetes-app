@@ -1,0 +1,30 @@
+# Number of pods to run
+replicaCount: 2
+
+# Your Go app image
+image:
+  repository: go-app-ms
+  pullPolicy: Never   # Never pull from internet, use minikube local image
+  tag: "latest"
+
+serviceAccount:
+  create: false
+
+service:
+  type: NodePort
+  port: 80
+
+ingress:
+  enabled: false  # We will enable this later when we set up a domain
+
+resources: {}
+
+autoscaling:
+  enabled: false
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+httpRoute:
+  enabled: false

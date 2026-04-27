@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: goweb-service
+spec:
+  type: NodePort # Use NodePort if you want to access it via Minikube IP
+  selector:
+    app: go-app-ms # Must match the Pod label in the Deployment
+  ports:
+    - protocol: TCP
+      port: 80       # The port the service sits on
+      targetPort: 80 # Must match the containerPort in the Deployment

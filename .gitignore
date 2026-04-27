@@ -1,0 +1,19 @@
+# Docker
+.env
+*.log
+
+# Helm
+go-app-chart/charts/
+go-app-chart/*.tgz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go binaries
+details/details
